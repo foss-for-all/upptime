@@ -1,7 +1,7 @@
 url: https://sso.fossforall.org/realms/fossforall/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 874
-lastUpdated: 2026-12-03T21:59:23.617Z
+responseTime: 642
+lastUpdated: 2026-12-04T11:27:06.200Z
 startTime: 2026-07-01T15:37:40.366Z
 generator: Upptime <https://github.com/upptime/upptime>
