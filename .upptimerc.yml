@@ -11,26 +11,33 @@ sites:
     url: https://forum.fossforall.org/srv/status
   - name: pretalx
     url: https://pretalx.fossforall.org
+  - name: Tickets
+    url: https://tickets.fossforall.org/control/
+    expectedStatusCodes:
+      - 200
+      - 302
   - name: 2025.fossforall.org
     url: https://2025.fossforall.org
   - name: 2026.fossforall.org
     url: https://2026.fossforall.org
   - name: OpenCloud
     url: $OPENCLOUD
-  - name: Kanboard
-    url: $KANBOARD
-    expectedStatusCodes:
-      - 200
-      - 302
+  # Stopped 2026-12-08
+  # - name: Kanboard
+  #   url: $KANBOARD
+  #   expectedStatusCodes:
+  #     - 200
+  #     - 302
   - name: Vaultwarden
     url: $VAULTWARDEN
-  - name: Documenso
-    url: $DOCUMENSO
-    expectedStatusCodes:
-      - 200
-      - 302
-  - name: Galene (Video Conference)
-    url: $GALENE
+  # Stopped 2026-12-08
+  # - name: Documenso
+  #   url: $DOCUMENSO
+  #   expectedStatusCodes:
+  #     - 200
+  #     - 302
+  # - name: Galene (Video Conference)
+  #   url: $GALENE
 
 assignees:
   - OctopusET
