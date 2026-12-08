@@ -1,7 +1,7 @@
 url: $KANBOARD
-status: up
-code: 200
-responseTime: 1312
-lastUpdated: 2026-12-08T08:01:23.506Z
+status: down
+code: 404
+responseTime: 542
+lastUpdated: 2026-12-08T16:53:22.988Z
 startTime: 2026-09-19T19:27:42.601Z
 generator: Upptime <https://github.com/upptime/upptime>
